@@ -79,8 +79,7 @@
 	- Lazy loading of images support
 	- Virtual list support
 	- Native scrolling only
-	- HTML configurable caching to load pages faster 
-	
+	- HTML configurable caching to load pages faster 	
 - Icons - includes very basic ones (menu, search) - use any icon font or library
 - Good [docs](http://www.idangero.us/framework7/docs), visual examples, starter apps and forum support
 - [Plugins API] (http://www.idangero.us/framework7/docs/plugins-api.html#.Vi-LSRCrSu4) to extend and share
